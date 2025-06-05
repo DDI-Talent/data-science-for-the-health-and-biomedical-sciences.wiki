@@ -2,6 +2,22 @@ Welcome to the website-ug-data-science wiki!
 
 This guide provides step-by-step instructions for updating the Data Science for Health and Biomedical Sciences website using RStudio and GitHub.
 
+## Resources 
+
+Trello board showing current status: https://trello.com/b/j7apnFod/quarto-website 
+
+GitHub repo: https://github.com/DDI-Talent/website-ug-data-science 
+
+Website: https://ddi-talent.github.io/website-ug-data-science/ 
+
+Notes from 8th May meeting: [UG Data Science meeting notes 8 May 2025.docx](https://uoe-my.sharepoint.com/:w:/r/personal/kdougla3_ed_ac_uk/Documents/UG%20Data%20Science%20meeting%20notes%208%20May%202025.docx?d=wc4491a53f2654465bb5ce98fa083740f&csf=1&web=1&e=6rWUcG) 
+
+2025-2026 weekly content [2025 - 26 Data Science for Health and Biomedical Sciences.docx](https://uoe-my.sharepoint.com/:w:/r/personal/kdougla3_ed_ac_uk/Documents/UG_BMedSci/Data%20Science/2025%20-%2026%20Data%20Science%20for%20Health%20and%20Biomedical%20Sciences.docx?d=w4402fc51174b4ba79b653b1326a9cb73&csf=1&web=1&e=nywDbf) 
+
+Inspiration: https://evalsp25.classes.andrewheiss.com/ 
+
+Quarto docs: https://quarto.org/
+
 ## Prerequisites
 
 1.  R (version 4.0 or later)
@@ -88,6 +104,18 @@ install.packages(c("quarto", "staticryptR", "fontawesome"))
 1.  Push your changes to the `main` branch
 2.  The site is automatically published to GitHub Pages from the `docs` directory
 3.  Visit the site at: https://ddi-talent.github.io/website-ug-data-science/
+
+## Analytics 
+
+Currently there is no analytics tracking implemented. There is potential to add Google analytics (someone will need to use their Google account). Here is a step-by-step guide: 
+
+https://medium.com/@mubaraqabdulmaleek/step-by-step-guide-to-setting-up-google-analytics-4-on-github-pages-fbaa5c4db636  
+
+Alternatives to GA would be worth investigating: 
+
+[Umami](https://umami.is/) 
+
+[Simple Analytics](https://www.simpleanalytics.com/)
 
 ## Troubleshooting
 
