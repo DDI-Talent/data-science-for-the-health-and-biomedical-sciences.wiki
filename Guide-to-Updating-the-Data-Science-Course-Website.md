@@ -25,7 +25,7 @@ This guide provides step-by-step instructions for updating the Data Science for 
 Run the following in the R console:
 
 ``` r
-install.packages(c("quarto", "rmarkdown", "distill"))
+install.packages(c("quarto", "staticryptR", "fontawesome"))
 ```
 
 ## Updating Website Content
